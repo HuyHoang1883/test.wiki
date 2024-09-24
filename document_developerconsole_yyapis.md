@@ -1,9 +1,9 @@
-YYAPIs 開発者コンソールの使い方
+# YYAPIs 開発者コンソールの使い方
 
 Google Chromeで[<u>YYAPIs
 管理者コンソール</u>](http://api-web.yysystem2021.com)にログインします。
 
-パスワードの変更
+# パスワードの変更
 
 初ログインで使用した初期パスワードを変更してから使い始めることをお勧めします。
 
@@ -18,7 +18,7 @@ style="width:6.26772in;height:2.84722in" />
 
 <img src="./media/image4.png" style="width:6.26772in;height:4.75in" />
 
-APIキーの管理
+# APIキーの管理
 
 **新しいAPIキーの発行**
 
