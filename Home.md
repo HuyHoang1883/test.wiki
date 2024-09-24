@@ -1,1 +1,1 @@
-x
+<p style="color: red">Homepage</p>
