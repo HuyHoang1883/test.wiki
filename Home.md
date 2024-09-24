@@ -1,10 +1,35 @@
-
-  | 説明 | 詳細
--- | -- | --
-service YYSpeech { |   |  
-rpc RecognizeStream(stream StreamRequest) returns (stream StreamResponse) {}; | 双方向ストリーミング音声認識 |  
-rpc Recognize(Request) returns (Response) {}; | 単項音声認識 | 未実装
-rpc Morphologize(MorphologizeRequest) returns (MorphologizeResponse) {}; | 形態素解析 | 未実装
-} |   |  
+YYAPIs 開発者コンソールの使い方
 
 
+Google Chromeで[YYAPIs 管理者コンソール](http://api-web.yysystem2021.com/)にログインします。
+
+パスワードの変更
+
+初ログインで使用した初期パスワードを変更してから使い始めることをお勧めします。
+
+アカウントアイコン > パスワードの変更 をクリックします。
+
+
+
+現在のパスワードと新しいパスワード、新しいパスワードの確認を入力します。
+更新ボタンを押すと、パスワードの変更が完了します。
+
+
+
+
+
+APIキーの管理
+
+新しいAPIキーの発行
+
+左側ドロワーの APIキーの管理 > Speech-To-Textの隣にある＋ボタンをクリック して、新しいAPIキーを発行します。
+
+
+
+
+
+
+
+
+
+コピーアイコンをクリックすると、クリップボードにAPIキーがコピーされます。APIキーは大切な情報であるため、取り扱いに注意してください。
