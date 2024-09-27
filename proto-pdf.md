@@ -1,1 +1,1 @@
-[check file](/yysystem-proto.pdf)
+[check file](yysystem-proto.pdf)
